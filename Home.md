@@ -6,6 +6,6 @@
     *    Circular Linked List
 * Stack - Implemented using simple linked list
 * Queue - Implemented using simple linked list
-* Insertion Sort - Two API are available one is with Comparator and another is Comparable. 
+* Insertion Sort - two API are available one is with Comparator and another is Comparable for each i.e. Simple List, List and Array. Reverse order sorting is also available. 
 * Binary tree    
 
